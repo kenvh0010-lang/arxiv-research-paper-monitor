@@ -1,0 +1,48 @@
+{
+  "title": "arXiv Research Paper Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "arXiv search query",
+      "type": "string",
+      "description": "Raw arXiv API search query (e.g. cat:cs.AI OR all:\"autonomous agent\").",
+      "editor": "textfield",
+      "prefill": "cat:cs.AI",
+      "default": "cat:cs.AI"
+    },
+    "categories": {
+      "title": "Filter by arXiv categories",
+      "type": "array",
+      "description": "Optional arXiv categories such as cs.AI, cs.CL, cs.LG.",
+      "editor": "stringList",
+      "default": []
+    },
+    "keywords": {
+      "title": "Filter by keywords",
+      "type": "array",
+      "description": "Optional keywords matched against paper titles and abstracts.",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxResults": {
+      "title": "Max papers to fetch",
+      "type": "integer",
+      "description": "Maximum number of papers returned per run (1 to 200).",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 25
+    },
+    "sortBy": {
+      "title": "Sort order",
+      "type": "string",
+      "description": "Field used by arXiv API to sort matching papers.",
+      "enum": [
+        "submittedDate",
+        "lastUpdatedDate",
+        "relevance"
+      ],
+      "default": "submittedDate"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://apify.com/schemas/v1/dataset.ide.json",
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "arxivId": {
+        "type": "string",
+        "title": "arXiv ID"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "authors": {
+        "type": "array",
+        "title": "Authors"
+      },
+      "primaryCategory": {
+        "type": "string",
+        "title": "Primary Category"
+      },
+      "categories": {
+        "type": "array",
+        "title": "Categories"
+      },
+      "published": {
+        "type": "string",
+        "title": "Published"
+      },
+      "updated": {
+        "type": "string",
+        "title": "Updated"
+      },
+      "summary": {
+        "type": "string",
+        "title": "Abstract"
+      },
+      "absUrl": {
+        "type": "string",
+        "title": "Abstract URL"
+      },
+      "pdfUrl": {
+        "type": "string",
+        "title": "PDF URL"
+      },
+      "bibtex": {
+        "type": "string",
+        "title": "BibTeX"
+      },
+      "fetchedAt": {
+        "type": "string",
+        "title": "Fetched At"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "arxivId",
+          "primaryCategory",
+          "title",
+          "published",
+          "absUrl",
+          "pdfUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "arxivId": {
+            "label": "ID",
+            "format": "text"
+          },
+          "primaryCategory": {
+            "label": "Category",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "published": {
+            "label": "Published",
+            "format": "text"
+          },
+          "absUrl": {
+            "label": "Abstract",
+            "format": "link"
+          },
+          "pdfUrl": {
+            "label": "PDF",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

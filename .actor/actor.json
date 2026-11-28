@@ -1,0 +1,17 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "arxiv-research-paper-monitor",
+  "title": "arXiv Research Paper Monitor",
+  "description": "Query arXiv Atom API by category and keyword to extract structured paper metadata, abstracts, PDF links, and BibTeX.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "inputSchema": "./input_schema.json",
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

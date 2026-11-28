@@ -1,0 +1,14 @@
+{
+  "name": "arxiv-research-paper-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Query arXiv Atom API by category and keyword to extract structured paper metadata, abstracts, PDF links, and BibTeX.",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/actor.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}
